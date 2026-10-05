@@ -1,4 +1,4 @@
-# Enterprise Application Examples
+# Azure Enterprise Application Examples
 
 Documenting a **client/server Enterprise Application test in Microsoft Entra ID (Azure AD)**, a good approach is to describe both the identity architecture and the validation activities performed.
 
