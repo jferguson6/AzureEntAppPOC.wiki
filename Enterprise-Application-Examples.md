@@ -2,7 +2,7 @@
 
 Documenting a **client/server Enterprise Application test in Microsoft Entra ID (Azure AD)**, a good approach is to describe both the identity architecture and the validation activities performed.
 
-Based on internal Entra-related design and testing documents, server-side token validation and centralized authentication controls are considered the preferred model because trust decisions should occur on the API/server rather than on the client. citeturn1search20turn1search36
+Based on internal Entra-related design and testing documents, server-side token validation and centralized authentication controls are considered the preferred model because trust decisions should occur on the API/server rather than on the client. 
 
 ## 1. Objective
 
