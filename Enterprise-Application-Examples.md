@@ -10,7 +10,6 @@ Validate that a client application can securely authenticate users through Micro
 
 ## 2. Architecture
 
-```text
 +-------------------+
 | Client Application|
 | (Web/Mobile/App)  |
@@ -104,7 +103,7 @@ Validate API access token is issued.
   - tenant ID
   - user claims
 
-Token audience and claim validation are important authentication requirements. citeturn1search67
+Token audience and claim validation are important authentication requirements. 
 
 ## TC-03 Server-Side Token Validation
 
@@ -126,7 +125,7 @@ Verify API validates access token.
 - Valid token accepted.
 - Invalid token rejected.
 
-Internal technical guidance specifically notes that token validation should occur on the resource server/API and not be trusted on the client side. citeturn1search20turn1search36
+Internal technical guidance specifically notes that token validation should occur on the resource server/API and not be trusted on the client side. 
 
 ## TC-04 Authorization
 
@@ -166,7 +165,7 @@ Verify only approved tenants can access the application.
 - Approved tenant succeeds.
 - Unauthorized tenant denied.
 
-Several internal Entra designs include validating the tenant ID from the token against an approved tenant allow-list. citeturn1search23turn1search29
+Several internal Entra designs include validating the tenant ID from the token against an approved tenant allow-list. 
 
 ## TC-06 Conditional Access Validation
 
@@ -240,4 +239,4 @@ Call API without required scope.
 - Conditional Access results
 - Sign-in logs from Entra ID
 
-This format works well for architecture reviews, security reviews, SARC reviews, and operational handoff documents for Enterprise Applications in Entra ID. It also aligns with the client/server pattern you've been discussing recently around application registrations, enterprise apps, token issuance, and server-side validation. citeturn1search20turn1search29turn1search67
+This format works well for architecture reviews, security reviews, SARC reviews, and operational handoff documents for Enterprise Applications in Entra ID. It also aligns with the client/server pattern you've been discussing recently around application registrations, enterprise apps, token issuance, and server-side validation. 
