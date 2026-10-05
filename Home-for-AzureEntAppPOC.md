@@ -1,1 +1,0 @@
-This repository will be used for various testing of Enterprise App scenarios
